@@ -5,5 +5,5 @@ gensim>=4.0.0
 annoy>=1.17.0
 click>=8.0.0
 rich>=13.0.0
-PySide6>=6.0.0
+PySide6>=6.10.3
 
